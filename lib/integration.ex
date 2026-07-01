@@ -8,7 +8,7 @@ defmodule Bonfire.ExtensionTemplate do
   alias Bonfire.Common.Utils
 
   declare_extension(
-    "Bonfire.ExtensionTemplate",
+    l("Bonfire.ExtensionTemplate"),
     icon: "bi:app",
     description: l("An awesome extension")
     # default_nav: [
